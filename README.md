@@ -45,17 +45,20 @@ python3 regex.py test_data.txt
 
 Extracted Emails:
 
+
 user@example.com
 
 firstname.lastname@company.co.uk
 
 Extracted URLs:
 
+
 https://www.example.com
 
 https://subdomain.example.org/page
 
 Extracted Phone Numbers:
+
 
 (123) 456-7890
 
@@ -69,11 +72,13 @@ Extracted Phone Numbers:
 
 Extracted Credit Card Numbers:
 
+
 1234 5678 9012 3456
 
 1234-5678-9012-3456
 
 Extracted Hashtags:
+
 
 #example
 #ThisIsAHashtag
