@@ -44,14 +44,17 @@ python3 regex.py test_data.txt
 ## Sample Output
 
 Extracted Emails:
+
 user@example.com
 firstname.lastname@company.co.uk
 
 Extracted URLs:
+
 https://www.example.com
 https://subdomain.example.org/page
 
 Extracted Phone Numbers:
+
 (123) 456-7890
 123-456-7890
 123.456.7890
@@ -59,10 +62,12 @@ Extracted Phone Numbers:
 +25012345678
 
 Extracted Credit Card Numbers:
+
 1234 5678 9012 3456
 1234-5678-9012-3456
 
 Extracted Hashtags:
+
 #example
 #ThisIsAHashtag
 
@@ -74,9 +79,8 @@ user@example.com
 firstname.lastname@company.co.uk
 
 ### URLs
-https://www.example.comLinks to an external site.
-https://subdomain.example.org/pageLinks to an external site.
-
+https://www.example.com
+https://subdomain.example.org/pageL
 ### Phone Numbers
 (123) 456-7890
 123-456-7890
