@@ -92,20 +92,31 @@ firstname.lastname@company.co.uk
 
 ### URLs
 https://www.example.com
+
 https://subdomain.example.org/pageL
+
 ### Phone Numbers
+
 (123) 456-7890
+
 123-456-7890
+
 123.456.7890
+
 0912345678
+
 +25012345678
 
 ### Credit Card Numbers
+
 1234 5678 9012 3456
+
 1234-5678-9012-3456
 
 ### Hashtags
+
 #example
+
 #ThisIsAHashtag
 
 ## File Structure
