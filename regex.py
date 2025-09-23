@@ -23,7 +23,7 @@ def extract_phone_numbers(text):
     Extracts phone numbers from the given text.
     Args: text (str): The input text containing phone numbers.
     """
-    phone_pattern = r'\+?\d[\d -]{8,}\d'
+    phone_pattern = r'(?:\+?\d{10,12}|\(?\d{3}\)?[ .-]?\d{3}[ .-]?\d{4,6})'
     return re.findall(phone_pattern, text)
     #return a list of all phone numbers found in the text
 def extract_credit_cards(text):

@@ -52,8 +52,11 @@ https://www.example.com
 https://subdomain.example.org/page
 
 Extracted Phone Numbers:
+(123) 456-7890
 123-456-7890
-+1-555-123-4567
+123.456.7890
+0912345678
++25012345678
 
 Extracted Credit Card Numbers:
 1234 5678 9012 3456
@@ -78,6 +81,8 @@ https://subdomain.example.org/pageLinks to an external site.
 (123) 456-7890
 123-456-7890
 123.456.7890
+0912345678
++25012345678
 
 ### Credit Card Numbers
 1234 5678 9012 3456
@@ -122,8 +127,7 @@ The script includes robust error handling for:
 ## Limitations
 
 1. URL Pattern: May capture extra characters after URLs
-2. Phone Formats: Limited support for formats with parentheses or dots
-3. False Positives: Some patterns may match unintended text
+2. False Positives: Some patterns may match unintended text
 
 ## Author
 
