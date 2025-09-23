@@ -1,6 +1,7 @@
 import re
 import sys
 
+
 def extract_emails(text):
     """
     Extracts email addresses from the given text.
@@ -32,6 +33,18 @@ def extract_credit_cards(text):
     """
     credit_card_pattern = r'\b(?:\d[ -]*?){13,16}\b'
     return re.findall(credit_card_pattern, text)
+    #return a list of all credit card numbers found in the text
+
+def extract_hashtags(text):
+    """
+    Extracts hashtags from the given text.
+    Args: text (str): The input text containing hashtags.
+    """
+    hashtag_pattern = r'#\w+'
+    return re.findall(hashtag_pattern, text)
+    #return a list of all hashtags found in the text
+
+
 def main():
     if len(sys.argv) != 2:
         print("Usage: python regex.py <input_file>")
@@ -50,6 +63,7 @@ def main():
         urls = extract_urls(text) #extracts urls from the text
         phone_numbers = extract_phone_numbers(text) #extracts phone numbers from the text
         credit_cards = extract_credit_cards(text) #extracts credit card numbers from the text
+        hashtags = extract_hashtags(text) #extracts hashtags from the text
 
         print("Extracted Emails:")
         for email in emails:
@@ -78,6 +92,13 @@ def main():
             loops through the list of extracted credit card numbers and prints each one.
             """
             print(card)
+
+        print("\nExtracted Hashtags:")
+        for hashtag in hashtags:
+            """
+            loops through the list of extracted hashtags and prints each one.
+            """
+            print(hashtag)
 
     except FileNotFoundError:
         print(f"Error: File '{input_file}' not found.")

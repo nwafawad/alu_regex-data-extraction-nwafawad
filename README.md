@@ -1,6 +1,6 @@
 # Regex data extraction tool
 
-A Python script that extracts data from text files using regular expressions. This tool can extract emails, URLs, phone numbers, and credit card numbers from any text document.
+A Python script that extracts data from text files using regular expressions. This tool can extract emails, URLs, phone numbers, credit card numbers, and hashtags from any text document.
 
 ## Features
 
@@ -8,6 +8,7 @@ A Python script that extracts data from text files using regular expressions. Th
 - URL Detection: Finds URLs
 - Phone Number Recognition: Extracts phone numbers in multiple formats
 - Credit Card Detection: Identifies credit card numbers with various separators
+- Hashtag Extraction: Identifies hashtags from social media content
 - Error Handling: handling of file errors and invalid inputs
 
 ## Requirements
@@ -58,6 +59,10 @@ Extracted Credit Card Numbers:
 1234 5678 9012 3456
 1234-5678-9012-3456
 
+Extracted Hashtags:
+#example
+#ThisIsAHashtag
+
 
 ## Supported patterns examples
 
@@ -78,6 +83,10 @@ https://subdomain.example.org/pageLinks to an external site.
 1234 5678 9012 3456
 1234-5678-9012-3456
 
+### Hashtags
+#example
+#ThisIsAHashtag
+
 ## File Structure
 
 
@@ -93,6 +102,7 @@ alu_regex-data-extraction-nwafawad/
 - extract_urls(text): Extracts URLs from text
 - extract_phone_numbers(text): Extracts phone numbers from text
 - extract_credit_cards(text): Extracts credit card numbers from text
+- extract_hashtags(text): Extracts hashtags from text
 - main(): Main function that orchestrates the extraction process
 
 ## Error Handling
@@ -117,4 +127,4 @@ The script includes robust error handling for:
 
 ## Author
 
-**Nawaf Ahmed** (nwafawad)
+Nawaf Ahmed (nwafawad)
