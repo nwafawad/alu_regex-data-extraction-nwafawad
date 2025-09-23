@@ -2,8 +2,8 @@ Email addresses:
 user@example.com
 firstname.lastname@company.co.uk
 URLs:
-https://www.example.com Links to an external site.
-https://subdomain.example.org/page Links to an external site.
+https://www.example.com 
+https://subdomain.example.org/page 
 Phone numbers (various formats):
 (123) 456-7890
 123-456-7890
