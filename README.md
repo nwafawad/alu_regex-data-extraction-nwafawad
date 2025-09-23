@@ -124,11 +124,6 @@ The script includes robust error handling for:
 - Document processing automation
 - Web scraping data cleanup
 
-## Limitations
-
-1. URL Pattern: May capture extra characters after URLs
-2. False Positives: Some patterns may match unintended text
-
 ## Author
 
 Nawaf Ahmed (nwafawad)
